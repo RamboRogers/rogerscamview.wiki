@@ -1,4 +1,4 @@
-# General the URLs
+# Generate the URLs
 Here I will spell out how to do this on a UBNT DVR system.
 
 1. Login to your DVR Systems HTTP interface.
